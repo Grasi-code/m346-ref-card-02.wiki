@@ -66,8 +66,8 @@ Die App kann nun im Browser unter der URL http://localhost:3000 betrachtet werde
    Bash
 
    ```
-   docker build -t  galaxy444/m346-ref-card-liam-gleeson .
-   docker push  galaxy444/m346-ref-card-liam-gleeson
+   docker build -t  grasi-code/m346-ref-card-02 .
+   docker push  grasi-code/m346-ref-card-02
 
    ```
 
@@ -91,11 +91,11 @@ Die App kann nun im Browser unter der URL http://localhost:3000 betrachtet werde
        steps:
        - uses: actions/checkout@v3
        - name: Build the Docker image
-         run: docker build -t galaxy444/m346-ref-card-liam-gleeson .
+         run: docker build -t grasi-code/m346-ref-card-02 .
        - name: Log in to Docker Hub
          run: docker login -u $DOCKER_USERNAME -p $DOCKER_PASSWORD
        - name: Push the Docker image
-         run: docker push galaxy444/m346-ref-card-liam-gleeson
+         run: docker push grasi-code/m346-ref-card-02
 
    ```
 
